@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sipariş Notları</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="background-color: #eeeeee; padding: 10px 20px; border-bottom: 1px solid #cccccc;">
+        <a href="../../index.html" style="color: #222222; text-decoration: none; font-weight: bold;">
+            ← Ana Sayfa
+        </a>
+    </div>
+    <main class="kutu">
+    <h1>Sipariş Notları</h1>
+    <form id="form">
+      <input type="text" id="yeni" placeholder="Not yazın" autocomplete="off">
+      <button type="submit">Ekle</button>
+    </form>
+    <p id="uyari">Boş not eklenemez.</p>
+    <ul id="liste"></ul>
+    <p class="durum"><span id="kalan">0</span> açık not, toplam <span id="toplamNot">0</span> not</p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

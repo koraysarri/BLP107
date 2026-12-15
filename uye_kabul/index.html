@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üye Kabul Formu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="background-color: #eeeeee; padding: 10px 20px; border-bottom: 1px solid #cccccc;">
+        <a href="../index.html" style="color: #222222; text-decoration: none; font-weight: bold;">
+            ← Ana Sayfa
+        </a>
+    </div>
+    
+<div class="container">
+    <div class="form-container">
+        <h3 class="text-center mb-4">Üye Kabul Formu</h3>
+
+        <div id="sonucMesaji" class="alert d-none" role="alert"></div>
+
+        <form id="uyeForm" novalidate>
+            <div class="mb-3">
+                <label for="ad" class="form-label">Ad</label>
+                <input type="text" class="form-control" id="ad" placeholder="Adınızı giriniz">
+                <div class="invalid-feedback" id="adHata">Ad en az 3 karakter olmalıdır.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="soyad" class="form-label">Soyad</label>
+                <input type="text" class="form-control" id="soyad" placeholder="Soyadınızı giriniz">
+                <div class="invalid-feedback" id="soyadHata">Soyad en az 3 karakter olmalıdır.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="tc" class="form-label">T.C. Kimlik Numarası</label>
+                <input type="text" class="form-control" id="tc" maxlength="11" placeholder="11 haneli T.C. Kimlik No">
+                <div class="invalid-feedback" id="tcHata">Geçerli bir T.C. Kimlik No giriniz.</div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Doğum Tarihi</label>
+                <div class="row g-2">
+                    <div class="col-4">
+                        <select class="form-select" id="gun">
+                            <option value="">Gün</option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <select class="form-select" id="ay">
+                            <option value="">Ay</option>
+                            <option value="1">Ocak</option>
+                            <option value="2">Şubat</option>
+                            <option value="3">Mart</option>
+                            <option value="4">Nisan</option>
+                            <option value="5">Mayıs</option>
+                            <option value="6">Haziran</option>
+                            <option value="7">Temmuz</option>
+                            <option value="8">Ağustos</option>
+                            <option value="9">Eylül</option>
+                            <option value="10">Ekim</option>
+                            <option value="11">Kasım</option>
+                            <option value="12">Aralık</option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <select class="form-select" id="yil">
+                            <option value="">Yıl</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="text-danger small mt-1 d-none" id="yasHata">18 yaşından küçükler üye olamaz veya geçersiz tarih seçtiniz.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 mt-3">Kaydı Tamamla</button>
+        </form>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
