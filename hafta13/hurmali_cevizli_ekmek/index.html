@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hurmalı & Cevizli Artisan Ekmek</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Özel CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="background-color: #eeeeee; padding: 10px 20px; border-bottom: 1px solid #cccccc;">
+        <a href="../../index.html" style="color: #222222; text-decoration: none; font-weight: bold;">
+            ← Ana Sayfa
+        </a>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm bg-krem-blur">
+    <div class="container">
+      <a class="navbar-brand font-serif fw-bold fs-4 text-espresso" href="#">
+        Hurma & Ceviz
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#neden">Özellikler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#malzemeler">Malzemeler</a></li>
+          <li class="nav-item"><a class="nav-link" href="#yapilis">Yapılışı</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servis">Servis Önerisi</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-karamel rounded-pill px-4" href="#malzemeler">Tarife Git</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Alanı -->
+  <header class="hero d-flex align-items-center text-white">
+    <div class="container py-5 mt-5">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill badge-altin mb-3 px-3 py-2">
+            Rafine Şekersiz • Doğal Lezzet
+          </span>
+          <h1 class="display-3 fw-bold font-serif mb-3">
+            Hurmalı & Cevizli Artisan Ekmek
+          </h1>
+          <p class="lead mb-4 opacity-90">
+            Karamelize hurma parçaları ve kavrulmuş cevizlerle hazırlanan,
+            dışı çıtır içi yumuşacık ev yapımı ekmek rehberi.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <span class="meta-pill">Hazırlık: 20 dk</span>
+            <span class="meta-pill">Pişirme: 45 dk</span>
+            <span class="meta-pill">Zorluk: Kolay</span>
+          </div>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#malzemeler" class="btn btn-karamel btn-lg px-4 rounded-pill">Malzemeleri Gör</a>
+            <a href="#yapilis" class="btn btn-outline-light btn-lg px-4 rounded-pill">Adım Adım Tarif</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Neden Bu Ekmek? -->
+  <section id="neden" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="text-karamel fw-semibold text-uppercase small">Öne Çıkanlar</span>
+        <h2 class="font-serif display-6 fw-bold mt-1">Neden Bu Ekmek?</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card ozellik-kart h-100 border-0 shadow-sm overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=800&q=80" class="card-img-top ozellik-img" alt="Doğal hurmalı ekmek">
+            <div class="card-body p-4">
+              <h5 class="font-serif fw-bold">Doğal Tatlılık</h5>
+              <p class="text-muted mb-0">
+                Rafine şeker yerine olgun hurmaların karamelimsi aromasıyla tatlı ve dengeli bir lezzet sunar.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card ozellik-kart h-100 border-0 shadow-sm overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" class="card-img-top ozellik-img" alt="Cevizli çıtır kabuk">
+            <div class="card-body p-4">
+              <h5 class="font-serif fw-bold">Çıtır Ceviz Dokusu</h5>
+              <p class="text-muted mb-0">
+                İri kırılmış ve hafif kavrulmuş cevizler her dilimde doyurucu bir çıtırlık bırakır.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card ozellik-kart h-100 border-0 shadow-sm overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80" class="card-img-top ozellik-img" alt="Yumuşak iç doku">
+            <div class="card-body p-4">
+              <h5 class="font-serif fw-bold">Uzun Süre Taze</h5>
+              <p class="text-muted mb-0">
+                Hurmanın doğal nemi sayesinde oda sıcaklığında birkaç gün boyunca yumuşaklığını korur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Malzeme Hesaplayıcı -->
+  <section id="malzemeler" class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div>
+              <span class="text-karamel fw-semibold text-uppercase small">İnteraktif Liste</span>
+              <h2 class="font-serif fw-bold mb-0">Malzemeler</h2>
+            </div>
+            <div class="btn-group" role="group" aria-label="Somun sayısı">
+              <button type="button" class="btn btn-outline-karamel active somun-btn" data-carpan="1">1 Somun</button>
+              <button type="button" class="btn btn-outline-karamel somun-btn" data-carpan="2">2 Somun</button>
+              <button type="button" class="btn btn-outline-karamel somun-btn" data-carpan="4">4 Somun</button>
+            </div>
+          </div>
+
+          <p class="text-muted small mb-3">Hazırladığın malzemelerin üzerine tıklayarak işaretleyebilirsin.</p>
+
+          <ul class="list-group list-group-flush malzeme-listesi" id="malzemeListesi">
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="350">350</strong> g tam buğday unu</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="150">150</strong> g beyaz un</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="180">180</strong> g çekirdeksiz hurma (doğranmış)</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="120">120</strong> g ceviz içi (kavrulmuş, iri kırılmış)</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="320">320</strong> ml ılık su</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="7">7</strong> g kuru maya</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="8">8</strong> g tuz</span>
+            </li>
+            <li class="list-group-item malzeme-item">
+              <input class="form-check-input me-2" type="checkbox">
+              <span><strong class="miktar" data-temel="1">1</strong> tatlı kaşığı tarçın</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Fırın Zamanlayıcısı -->
+        <div class="col-lg-5">
+          <div class="p-4 rounded-4 bg-krem border timer-kutu shadow-sm">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-3 mb-3 timer-img" alt="Fırında pişen ekmek">
+            <h4 class="font-serif fw-bold mb-1">Fırın Zamanlayıcısı</h4>
+            <p class="text-muted small mb-3">200°C önceden ısıtılmış fırında ideal pişirme süresi.</p>
+            <div class="display-4 fw-bold text-karamel text-center my-3" id="zamanGoster">45:00</div>
+            <div class="d-flex gap-2 justify-content-center flex-wrap">
+              <button type="button" class="btn btn-karamel rounded-pill px-4" id="zamanBaslat">Başlat</button>
+              <button type="button" class="btn btn-outline-secondary rounded-pill px-3" id="zamanDurdur">Duraklat</button>
+              <button type="button" class="btn btn-outline-dark rounded-pill px-3" id="zamanSifirla">Sıfırla</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Adım Adım Yapılış -->
+  <section id="yapilis" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <span class="text-karamel fw-semibold text-uppercase small">Hazırlanışı</span>
+        <h2 class="font-serif display-6 fw-bold mt-1">Adım Adım Tarif</h2>
+      </div>
+
+      <div class="mb-4 col-lg-8 mx-auto">
+        <div class="d-flex justify-content-between small mb-1">
+          <span>İlerleme Durumu</span>
+          <strong id="ilerlemeYazi">0 / 5 adım tamamlandı</strong>
+        </div>
+        <div class="progress rounded-pill" style="height: 12px;">
+          <div class="progress-bar bg-karamel" id="ilerlemeCubuk" role="progressbar" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="col-lg-8 mx-auto d-grid gap-3">
+        <div class="adim-kart p-4 rounded-4 bg-white shadow-sm d-flex gap-3 align-items-start">
+          <div class="adim-no">1</div>
+          <div class="flex-grow-1">
+            <h5 class="font-serif fw-bold mb-1">Hurmaları Hazırla</h5>
+            <p class="text-muted mb-2">Hurmaları küçük doğrayıp 10 dakika ılık suda beklet, ardından süz. Cevizleri tavada 3-4 dakika hafifçe kavur.</p>
+            <button type="button" class="btn btn-sm btn-outline-karamel rounded-pill adim-btn">Tamamlandı İşaretle</button>
+          </div>
+        </div>
+
+        <div class="adim-kart p-4 rounded-4 bg-white shadow-sm d-flex gap-3 align-items-start">
+          <div class="adim-no">2</div>
+          <div class="flex-grow-1">
+            <h5 class="font-serif fw-bold mb-1">Hamuru Yoğur</h5>
+            <p class="text-muted mb-2">Unları, mayayı, tarçını ve tuzu karıştır. Ilık suyu ekleyip ele hafif yapışan, pürüzsüz bir hamur olana kadar 8 dakika yoğur.</p>
+            <button type="button" class="btn btn-sm btn-outline-karamel rounded-pill adim-btn">Tamamlandı İşaretle</button>
+          </div>
+        </div>
+
+        <div class="adim-kart p-4 rounded-4 bg-white shadow-sm d-flex gap-3 align-items-start">
+          <div class="adim-no">3</div>
+          <div class="flex-grow-1">
+            <h5 class="font-serif fw-bold mb-1">Hurma ve Cevizi Ekle</h5>
+            <p class="text-muted mb-2">Hamuru tezgahta açıp hurma ve cevizleri yay, katlayarak eşit dağılana kadar nazikçe yoğur.</p>
+            <button type="button" class="btn btn-sm btn-outline-karamel rounded-pill adim-btn">Tamamlandı İşaretle</button>
+          </div>
+        </div>
+
+        <div class="adim-kart p-4 rounded-4 bg-white shadow-sm d-flex gap-3 align-items-start">
+          <div class="adim-no">4</div>
+          <div class="flex-grow-1">
+            <h5 class="font-serif fw-bold mb-1">Mayalandır</h5>
+            <p class="text-muted mb-2">Üzerini örtüp ılık bir yerde yaklaşık 1 saat, hamur iki katına çıkana kadar dinlendir.</p>
+            <button type="button" class="btn btn-sm btn-outline-karamel rounded-pill adim-btn">Tamamlandı İşaretle</button>
+          </div>
+        </div>
+
+        <div class="adim-kart p-4 rounded-4 bg-white shadow-sm d-flex gap-3 align-items-start">
+          <div class="adim-no">5</div>
+          <div class="flex-grow-1">
+            <h5 class="font-serif fw-bold mb-1">Pişir ve Dinlendir</h5>
+            <p class="text-muted mb-2">Şekil verip üzerine çizik at. 200°C fırında 45 dakika üzeri altın kahverengi olana kadar pişir. Dilimlemeden önce 30 dakika soğut.</p>
+            <button type="button" class="btn btn-sm btn-outline-karamel rounded-pill adim-btn">Tamamlandı İşaretle</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servis Önerileri -->
+  <section id="servis" class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80" class="img-fluid rounded-4 shadow-sm" alt="Dilimlenmiş ekmek servis önerisi">
+        </div>
+        <div class="col-md-6">
+          <span class="text-karamel fw-semibold text-uppercase small">Eşlikçiler</span>
+          <h2 class="font-serif fw-bold mt-1 mb-3">En Güzel Servis Önerileri</h2>
+          <p class="text-muted">Fırından yeni çıkmış ılık bir dilim hurmalı cevizli ekmek şu eşlikçilerle harika olur:</p>
+          <ul class="list-unstyled d-grid gap-2 mt-3">
+            <li>• <strong>Tereyağı & Deniz Tuzu:</strong> Tatlı-tuzlu dengesini en iyi ortaya çıkaran klasik.</li>
+            <li>• <strong>Tahin & Pekmez:</strong> Hurmanın karamel notalarını güçlendirir.</li>
+            <li>• <strong>Taze Kaymak veya Labne:</strong> Kahvaltılarda hafif ve kremamsı bir doku verir.</li>
+            <li>• <strong>Filtre Kahve / Türk Kahvesi:</strong> İkindi çayına veya kahveye mükemmel eşlik eder.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center text-white bg-espresso">
+    <div class="container">
+      <p class="font-serif fs-5 mb-1">Hurma & Ceviz</p>
+      <p class="small opacity-75 mb-0">HTML, CSS, Bootstrap 5 ve jQuery ile hazırlanmıştır.</p>
+    </div>
+  </footer>
+
+  <!-- Sağ Alt Köşe Test Açma Butonu -->
+  <button type="button" id="quizAcBtn" class="btn btn-karamel rounded-pill shadow-lg px-4 py-2">
+    Lezzet Testini Aç
+  </button>
+
+  <!-- Köşeden Çıkan Pop-up Test -->
+  <div id="quizPopup" class="quiz-popup shadow-lg rounded-4 bg-white border">
+    <div class="quiz-header d-flex justify-content-between align-items-center p-3 text-white bg-espresso rounded-top-4">
+      <div>
+        <h6 class="font-serif mb-0 fw-bold">Ne Kadar Hurmalı Cevizli Ekmek Seviyorsun?</h6>
+        <small class="opacity-75">5 soruluk lezzet testi</small>
+      </div>
+      <button type="button" class="btn-close btn-close-white" id="quizKapatBtn" aria-label="Kapat"></button>
+    </div>
+    <div class="p-3" id="quizIcerik">
+      <!-- jQuery ile doldurulur -->
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Özel JS -->
+  <script src="script.js"></script>
+</body>
+</html>

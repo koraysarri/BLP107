@@ -1,0 +1,183 @@
+:root {
+    --krem: #faf6f0;
+    --espresso: #2c1e16;
+    --karamel: #8b4513;
+    --karamel-koyu: #6e350e;
+    --altin: #c89b6e;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--krem);
+    color: var(--espresso);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .text-espresso {
+    color: var(--espresso) !important;
+  }
+  
+  .text-karamel {
+    color: var(--karamel) !important;
+  }
+  
+  .bg-krem {
+    background-color: var(--krem) !important;
+  }
+  
+  .bg-espresso {
+    background-color: var(--espresso) !important;
+  }
+  
+  .bg-karamel {
+    background-color: var(--karamel) !important;
+  }
+  
+  .bg-krem-blur {
+    background-color: rgba(250, 246, 240, 0.94);
+    backdrop-filter: blur(8px);
+  }
+  
+  /* Butonlar */
+  .btn-karamel {
+    background-color: var(--karamel);
+    border-color: var(--karamel);
+    color: #fff;
+  }
+  .btn-karamel:hover,
+  .btn-karamel:focus {
+    background-color: var(--karamel-koyu);
+    border-color: var(--karamel-koyu);
+    color: #fff;
+  }
+  
+  .btn-outline-karamel {
+    color: var(--karamel);
+    border-color: var(--karamel);
+  }
+  .btn-outline-karamel:hover,
+  .btn-outline-karamel.active {
+    background-color: var(--karamel);
+    border-color: var(--karamel);
+    color: #fff;
+  }
+  
+  /* Hero */
+  .hero {
+    min-height: 88vh;
+    background:
+      linear-gradient(90deg, rgba(44, 30, 22, 0.9) 0%, rgba(44, 30, 22, 0.45) 100%),
+      url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  }
+  
+  .badge-altin {
+    background-color: var(--altin);
+    color: var(--espresso);
+  }
+  
+  .meta-pill {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50rem;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Kartlar */
+  .ozellik-kart {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-radius: 1rem;
+  }
+  .ozellik-kart:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(44, 30, 22, 0.12) !important;
+  }
+  .ozellik-img {
+    height: 210px;
+    object-fit: cover;
+  }
+  
+  .timer-img {
+    height: 170px;
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  /* Malzeme Listesi */
+  .malzeme-item {
+    cursor: pointer;
+    padding: 0.85rem 0.5rem;
+    background: transparent;
+    transition: color 0.2s ease, opacity 0.2s ease;
+  }
+  .malzeme-item.tamam span {
+    text-decoration: line-through;
+    opacity: 0.55;
+  }
+  
+  /* Adım Kartları */
+  .adim-no {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background-color: var(--karamel);
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .adim-kart.bitti {
+    opacity: 0.72;
+    background-color: #f4efe8 !important;
+  }
+  .adim-kart.bitti .adim-no {
+    background-color: #2e7d32;
+  }
+  
+  /* Köşeden Çıkan Pop-up Test */
+  #quizAcBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1040;
+  }
+  
+  .quiz-popup {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: min(365px, calc(100vw - 40px));
+    z-index: 1050;
+    display: none;
+    transform: translateY(28px);
+    transition: transform 0.3s ease;
+  }
+  
+  .quiz-popup.acik {
+    transform: translateY(0);
+  }
+  
+  .quiz-secenek {
+    text-align: left;
+    border: 1px solid #e6dccf;
+    background-color: #fff;
+    border-radius: 0.65rem;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.92rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+  .quiz-secenek:hover {
+    background-color: var(--krem);
+    border-color: var(--altin);
+  }
