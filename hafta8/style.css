@@ -1,2 +1,37 @@
-html { scroll-behavior: smooth; } 
-section { scroll-margin-top: 70px; }
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 96px;
+}
+
+section {
+    scroll-margin-top: 110px;
+}
+
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #cccccc;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    z-index: 1040;
+}
+
+.top-bar a {
+    color: #222222;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar.fixed-top {
+    top: 40px;
+    z-index: 1030;
+}

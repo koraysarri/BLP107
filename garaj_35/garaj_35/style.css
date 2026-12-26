@@ -50,3 +50,6 @@ nav a {
 nav a:hover {
     color: #ff6b00;
 }
+body > div:first-child {
+    text-align: left;
+}
